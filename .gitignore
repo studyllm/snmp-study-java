@@ -6,6 +6,8 @@
 hs_err_pid*
 replay_pid*
 
+docs/
+
 # Maven
 target/
 pom.xml.tag
